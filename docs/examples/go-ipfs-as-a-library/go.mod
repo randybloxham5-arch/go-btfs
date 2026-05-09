@@ -8,8 +8,8 @@ require (
 	github.com/bittorrent/go-btfs-files v0.3.1
 	github.com/bittorrent/interface-go-btfs-core v0.8.2
 	github.com/klauspost/cpuid v1.2.4 // indirect
-	github.com/libp2p/go-libp2p v0.24.2
-	github.com/multiformats/go-multiaddr v0.8.0
+	github.com/libp2p/go-libp2p v0.27.8
+	github.com/multiformats/go-multiaddr v0.9.0
 )
 
 replace github.com/ipfs/go-ipfs => ./../../..
